@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+.banner{
+    width: 100vw;
+    height: 320px;
+}
+.container{
+    margin: 0 auto;
+    width: 1000px;
+    text-align: center;
+}
+.languages a{
+
+text-decoration: underline;
+color: black;
+
+}
+.languages a:hover{
+    color: red;
+}
+h1 {
+    font-family: serif;
+    font-size: 70px;   
+}
+.textl{
+    padding: 20px;
+    width: 45.5%;
+    text-align: justify
+}
+.textr{
+    padding: 20px;
+    width: 45.5%;
+    text-align: justify
+    
+}
+.texts{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.textb{
+    padding: 0 20px;
+    width: 45.5%;
+    text-align: justify
+    
+}
+
+h2{
+    font-family: serif;
+}
+.search{
+    padding:0 10px;
+    text-align: center;
+    width: 50px;
+    height: 29px;
+    
+}
+
+.right{
+    width: 45.5%;
+    display: flex;
+    justify-content: space-around;
+
+}
+.donate{
+    margin-top: 30px;
+    text-align: center;
+}
+.donate a{
+    color: red;
+}
+.image{
+    padding: 5px;
+}
+.images{
+    display: flex;
+    justify-content: center;
+}
+ul{
+    margin: 10px auto;
+    width: 400px;
+    display: flex;
+    justify-content: space-between;
+
+}
+nav a{
+    color: black;
+    text-decoration: underline;
+}
+a:hover{
+    color: red;
+}
+
+.final{
+    margin-top: 25px;
+    text-align: left;
+}
+.final strong{
+    font-size: 20px;
+}
+.banner-last{
+    width: 100vw;
+    height: 200px;
+}
+.footer a{
+    color: black;
+}
+.footer a:hover{
+    color: red;
+}
+
+.footer {
+
+display: flex;
+justify-content: space-around;
+}
